@@ -96,6 +96,10 @@ def test_is_passing_boundary_just_below_60() -> None:
     """A score just under 60 is not passing."""
     assert is_passing(59.99) is False
 
+def test_is_passing_zero_returns_false() -> None:
+    """A score of 0 is not passing."""
+    assert is_passing(0.0) is False
+
 def test_is_passing_invalid_above_100_raises() -> None:
     """A score above 100 raises ValueError."""
     with pytest.raises(ValueError):
