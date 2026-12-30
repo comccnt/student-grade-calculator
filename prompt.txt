@@ -1,1 +1,0 @@
-Read Claude.MD and github/workflows/claude_code_review.yaml . Explain to a begineer : what triggers this workflow , what steps does it run, and what will Claude Code check for in every PR? Keep the explanation simple
